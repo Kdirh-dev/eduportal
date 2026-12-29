@@ -91,12 +91,6 @@
             <i class="bi bi-eye"></i>
         </a>
 
-        <!-- Éditer -->
-        <a href="{{ route('admin.enrollments.edit', $enrollment) }}"
-           class="btn btn-sm btn-outline-warning" title="Éditer">
-            <i class="bi bi-pencil"></i>
-        </a>
-
         @if($enrollment->status == 'pending')
         <!-- Statut rapide -->
         <div class="dropdown">
